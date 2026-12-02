@@ -1,0 +1,20 @@
+{
+  "name": "appium",
+  "package": "Appium-Python-Client",
+  "version": "1.0.0",
+  "title": "مكتبة appium — أتمتة التطبيقات للغة APL",
+  "description": "أتمتة التطبيقات. كلمات عربية للغة APL تلف حزمة appium.",
+  "entry": "appium_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Appium-Python-Client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "appium"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-appium"
+}
